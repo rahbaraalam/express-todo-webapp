@@ -1,0 +1,64 @@
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    /* background: #000; */
+}
+.container h1{
+    border-bottom: 1px solid black;
+    width: 95%;
+    padding-bottom: 8px;
+}
+#todoform{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+input , textarea{
+    width: 90%;
+    padding: 8px;
+
+}
+#add-btn{
+    padding: 8px 12px ;
+    display: flex;
+    width: 60px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    outline: none;
+    border:1px solid black;
+    background:linear-gradient(yellow,orange);
+    cursor: pointer;
+}
+#todoitemContainer{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f1f1;
+  margin: 8px 0;
+  padding: 4px;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+.toggle-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
